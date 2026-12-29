@@ -1,5 +1,8 @@
 # BLOXCreate - Source Code Analysis
 
+
+![BLOXCreate-Source-Code Architecture](docs/architecture.svg)
+
 ## Overview
 **BLOXCreate** is a PHP-based web platform designed as a "Roblox Revival" or clone. It provides a community site for game discovery, character customization, and social interaction, mimicking the core experience of early-to-mid era Roblox. The project dates back to early 2017.
 
