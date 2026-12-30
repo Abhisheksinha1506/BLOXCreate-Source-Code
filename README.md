@@ -1,28 +1,6 @@
 # BLOXCreate - Source Code Analysis
 
-![BLOXCreate-Source-Code Architecture](docs/architecture.svg)
-
-<details>
-<summary>Technical Architecture &amp; Audit Flowchart (Mermaid)</summary>
-
-```mermaid
-flowchart TB
-    subgraph Entry["1. Entry & Interface (JavaScript/PHP)"]
-        UI["game.models.js, game.models.js"]
-    end
-    subgraph Core["2. Audited Code Modules"]
-        Logic["public_html, .logs, docs"]
-    end
-    subgraph Data["3. State, Assets & Integrations"]
-        Store["Three.js"]
-        Audit["[AUDIT] No CI/CD workflow (.github/workflows)"]
-    end
-    UI -->|"Invokes / Events"| Logic
-    Logic -->|"Reads / Writes"| Store
-    Logic -.->|"Audit Finding"| Audit
-```
-
-</details>
+![Folder map of BLOXCreate-Source-Code](docs/folder-map.svg)
 
 ## Overview
 **BLOXCreate** is a PHP-based web platform designed as a "Roblox Revival" or clone. It provides a community site for game discovery, character customization, and social interaction, mimicking the core experience of early-to-mid era Roblox. The project dates back to early 2017.
